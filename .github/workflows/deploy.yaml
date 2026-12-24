@@ -29,7 +29,7 @@ jobs:
             dist/grid-snake-light.svg?palette=github-light
 
       - name: Upload pages
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: dist
 
